@@ -17,7 +17,7 @@ We do it in a way we have more protections, but using the same mechanisms a MVC 
 The building blocks of this application are;
 
 * ASP.Net Core application on the server side for authentication & session management, on top of proxying requests to API's and serving the PWA form static content.
-* PWA - which is the UI of our application and documented at: [Projects - PWA](https://github.com/AdamRiddick/pwa/wiki/Projects::PWA)
+* PWA - which is the UI of our application and documented at: [Projects - PWA](https://github.com/AdamRiddick/pwa/wiki/Services::PWA)
 
 The idea is simple - accessing this hosted application servers our PWA after authenticating and authorizing the end-user. Any requests the PWA makes are routed through the server-side proxy application, which again authenticates and authorizes the request before proceeding.
 
