@@ -4,6 +4,14 @@ As the learning project uses a microservice architecture ([See: Architecture](ht
 
 To prevent this, build tooling and containers can be used to ease the pain of building the multiple parts ready to be ran. 
 
+## Local Settings
+
+Sensitive settings values have been redacted from the appsettings file, such as service URLs. In order to run the application locally, local settings file need creating. To configure the application for local use;
+
+1. In the `proxy` folder, add a file named appsettings.local.json
+2. Fill in any values that are redacted from appsettings.json.
+3. The application can now be ran.
+
 ## Running the application
 
 Currently, as the application contains only a single project serving a progressive web app, the application can be ran from the command line from the `proxy` folder but using the command;
