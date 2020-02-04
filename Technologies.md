@@ -24,6 +24,7 @@ This section of the wiki documents the technologies used for each service in the
 
 ### Tools
 
+* Cake
 * PNPM
 * TSLint
 * WebPack
