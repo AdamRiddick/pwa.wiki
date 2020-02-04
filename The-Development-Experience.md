@@ -12,6 +12,9 @@ Sensitive settings values have been redacted from the appsettings file, such as 
 2. Fill in any values that are redacted from appsettings.json.
 3. The application can now be ran.
 
+## Building the application
+From the root folder, run `.\build.ps1` from Powershell.
+
 ## Running the application
 
 Currently, as the application contains only a single project serving a progressive web app, the application can be ran from the command line from the `proxy` folder but using the command;
